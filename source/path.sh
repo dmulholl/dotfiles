@@ -78,6 +78,11 @@ if test -d "/opt/local/bin"; then
     PATH="$PATH:/opt/local/bin:/opt/local/sbin"
 fi
 
+# Snowflake CLI binaries.
+if test -d "$HOME/.local/share/snowflake-cli/bin"; then
+    PATH="$PATH:$HOME/.local/share/snowflake-cli/bin"
+fi
+
 # Add the default system path back on at the end.
 PATH="$PATH:$DEFAULT_PATH"
 
