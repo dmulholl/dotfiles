@@ -39,8 +39,11 @@ rsync -av --delete        \
     --exclude "/.Trashes"                   \
     --exclude "/.[Tt]rash"                  \
     --exclude "/.cache"                     \
-    --exclude "/.dotpyenvs"                 \
     --exclude "/.cargo"                     \
+    --exclude "/.docker"                    \
+    --exclude "/.dotpyenvs"                 \
+    --exclude "/.local"                     \
+    --exclude "/.npm"                       \
     --exclude "/.swiftpm"                   \
     --exclude "/dev/tmp"                    \
     --exclude "/dev/go"                     \
