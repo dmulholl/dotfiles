@@ -50,6 +50,7 @@ rsync -av --delete        \
     --exclude "/.rustup"                    \
     --exclude "/.swiftpm"                   \
     --exclude "/.vscode"                    \
+    --exclude "/.vscode-shared"             \
     --exclude "/dev/tmp"                    \
     --exclude "/dev/go"                     \
     --exclude "/dev/maps"                   \
