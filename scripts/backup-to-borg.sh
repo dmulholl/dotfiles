@@ -13,6 +13,8 @@ fi
 
 termtitle green "Borg: ${HOME} --> ${BORG_REPO}"
 
+cp "$HOME/Library/Application Support/Code/User/settings.json" "$HOME/dev/etc/vscode/settings.json"
+
 borg create --stats ::'{user}-{utcnow}' \
     ~/Books                             \
     ~/Documents                         \
@@ -23,7 +25,6 @@ borg create --stats ::'{user}-{utcnow}' \
     ~/.dotlocal                         \
     ~/.ssh                              \
     ~/.aws                              \
-    ~/.vscode                           \
     --exclude "*.Spotlight*"            \
     --exclude "*.DS_Store"              \
     --exclude "*.DocumentRevisions*"    \

@@ -28,6 +28,9 @@ fi
 # Increase the maximum number of files the process can have open.
 ulimit -n 4096
 
+# Backup VS Code settings.
+cp "$HOME/Library/Application Support/Code/User/settings.json" "$HOME/dev/etc/vscode/settings.json"
+
 # Run rsync in mirroring mode.
 rsync -av --delete        \
     --exclude ".DS_Store"                   \
@@ -44,7 +47,9 @@ rsync -av --delete        \
     --exclude "/.dotpyenvs"                 \
     --exclude "/.local"                     \
     --exclude "/.npm"                       \
+    --exclude "/.rustup"                    \
     --exclude "/.swiftpm"                   \
+    --exclude "/.vscode"                    \
     --exclude "/dev/tmp"                    \
     --exclude "/dev/go"                     \
     --exclude "/dev/maps"                   \
