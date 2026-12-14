@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/dmulholl/module-template/pkg/sample"
+	"github.com/dmulholl/go-module-template/pkg/sample"
 )
 
 func main() {

@@ -1,4 +1,4 @@
-module github.com/dmulholl/module-template
+module github.com/dmulholl/go-module-template
 
 go 1.26
 

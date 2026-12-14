@@ -7,8 +7,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/dmulholl/module-template/internal/httpserver"
-	"github.com/dmulholl/module-template/internal/shutdown"
+	"github.com/dmulholl/go-module-template/internal/httpserver"
+	"github.com/dmulholl/go-module-template/internal/shutdown"
 	"github.com/jessevdk/go-flags"
 	"golang.org/x/sync/errgroup"
 )

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/dmulholl/module-template/internal/models"
+	"github.com/dmulholl/go-module-template/internal/models"
 )
 
 // _requestTimeout bounds the total time a request handler may spend.
